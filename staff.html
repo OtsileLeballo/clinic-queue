@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Queue — Staff Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🏥 Staff Dashboard</h1>
+    <p>Manage the queue. Call the next patient.</p>
+    <a href="index.html" class="staff-link">← Patient view</a>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="refreshBtn">🔄 Refresh</button>
+      <button id="clearBtn" class="danger">🗑️ Clear all bookings</button>
+    </section>
+
+    <section id="queueList">
+      <!-- Bookings will appear here -->
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
