@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Queue — Book Your Spot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🏥 Clinic Queue</h1>
+    <p>Book your spot. Skip the wait.</p>
+    <a href="staff.html" class="staff-link">Staff login →</a>
+  </header>
+
+  <main>
+    <section class="booking-form">
+      <h2>Book an appointment</h2>
+
+      <label for="patientName">Full name</label>
+      <input type="text" id="patientName" placeholder="e.g. Thabo Mokoena">
+
+      <label for="patientPhone">Phone number</label>
+      <input type="tel" id="patientPhone" placeholder="e.g. 072 123 4567">
+
+      <label for="timeSlot">Choose a time slot</label>
+      <select id="timeSlot">
+        <option value="">-- Select a time --</option>
+        <option value="08:00">08:00</option>
+        <option value="09:00">09:00</option>
+        <option value="10:00">10:00</option>
+        <option value="11:00">11:00</option>
+        <option value="12:00">12:00</option>
+        <option value="13:00">13:00</option>
+        <option value="14:00">14:00</option>
+        <option value="15:00">15:00</option>
+      </select>
+
+      <button id="bookBtn">Book my spot</button>
+    </section>
+
+    <section id="confirmation" class="confirmation hidden">
+      <h2>✅ You're booked!</h2>
+      <p>Your queue number is:</p>
+      <p id="queueNumber" class="queue-number">--</p>
+      <p id="bookingDetails"></p>
+      <p class="note">Please arrive 10 minutes before your time slot.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
